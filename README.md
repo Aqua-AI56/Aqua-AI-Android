@@ -1,1 +1,1 @@
-# Aqua-AI-Android
+# Aqua-AI-Assitant-Android
